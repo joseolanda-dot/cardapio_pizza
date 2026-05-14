@@ -1,0 +1,44 @@
+/* Ícone do Carrinho no Topo */
+.cart-icon-container {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    cursor: pointer;
+}
+.cart-icon { width: 35px; filter: invert(1); }
+.cart-count {
+    position: absolute;
+    top: -5px; right: -5px;
+    background: var(--argila);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+}
+
+/* Sidebar do Carrinho */
+.carrinho-sidebar {
+    position: fixed;
+    right: -400px; /* Escondido inicialmente */
+    top: 0;
+    width: 350px;
+    height: 100%;
+    background: var(--branco);
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    z-index: 3000;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+}
+.carrinho-sidebar.active { right: 0; }
+
+.cart-header { padding: 20px; background: var(--terracota-dark); color: white; display: flex; justify-content: space-between; }
+#carrinho-itens { flex-grow: 1; padding: 20px; overflow-y: auto; }
+.cart-item { display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+.cart-footer { padding: 20px; border-top: 1px solid #ddd; }
+.btn-finalizar { background: var(--terracota-main); color: white; width: 100%; padding: 15px; border: none; cursor: pointer; font-weight: bold; }
+
+.btn-adicionar {
+    background: var(--terracota-main);
+    color: white; border: none; padding: 10px; width: 100%; cursor: pointer; border-radius: 5px;
+}

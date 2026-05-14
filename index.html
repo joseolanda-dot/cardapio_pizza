@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <div class="logo-container">
+        <h1>Doce Moda CIA</h1>
+    </div>
+    <div class="cart-icon-container" onclick="toggleCarrinho()">
+        <span class="cart-count">0</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Carrinho" class="cart-icon">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#camisetas">Camisetas</a></li>
+            <li><a href="#vestidos">Vestidos</a></li>
+            <li><a href="#acessorios">Acessórios</a></li>
+        </ul>
+    </nav>
+</header>
+
+<aside id="carrinho-sidebar" class="carrinho-sidebar">
+    <div class="cart-header">
+        <h2>Seu Carrinho</h2>
+        <span class="close-cart" onclick="toggleCarrinho()">&times;</span>
+    </div>
+    <div id="carrinho-itens">
+        </div>
+    <div class="cart-footer">
+        <p>Total: <strong id="cart-total">R$ 0,00</strong></p>
+        <button class="btn-finalizar" onclick="abrirPedidoFinal()">Finalizar Pedido</button>
+    </div>
+</aside>
+</body>
+</html>
